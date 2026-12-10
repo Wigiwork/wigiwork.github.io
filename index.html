@@ -17,11 +17,18 @@
       "legalName": "Wigiwork Inc. PBC",
       "url": "https://wigiwork.com/",
       "sameAs": [
-        "https://github.com/Wigiwork"
+        "https://github.com/Wigiwork",
+        "https://www.kaggle.com/organizations/wigiwork-inc-pbc",
+        "https://huggingface.co/wigiwork"
       ],
-      "subjectOf": {
-        "@id": "https://doi.org/10.5281/zenodo.24643471"
-      }
+      "subjectOf": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24643471"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25037513"
+        }
+      ]
     },
     {
       "@type": "Dataset",
@@ -29,7 +36,10 @@
       "identifier": "10.5281/zenodo.24643471",
       "name": "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks",
       "url": "https://wigiwork.github.io/",
-      "sameAs": "https://doi.org/10.5281/zenodo.24643471",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24643471",
+        "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates"
+      ],
       "description": "Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles across the US, UK/DACH, Central and Eastern Europe, and Latin America.",
       "creator": {
         "@id": "https://wigiwork.github.io/#organization"
@@ -60,6 +70,71 @@
           "contentUrl": "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/download/v2026.4/wigiwork_2026_european_uk_us_tech_ai_rates.json"
         }
       ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://wigiwork.github.io/#datasets",
+      "name": "Wigiwork open datasets",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://doi.org/10.5281/zenodo.24643471"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://doi.org/10.5281/zenodo.25037513"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25037513",
+      "identifier": "10.5281/zenodo.25037513",
+      "name": "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Compensation Matrix (104 Specializations)",
+      "url": "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.25037513",
+        "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix",
+        "https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy"
+      ],
+      "description": "Q4 2026 modeled benchmark bands for 104 Wigiwork technical specializations in 10 fields, calibrated to published candidate asking ranges.",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Anatolii Feher",
+          "affiliation": {
+            "@id": "https://wigiwork.github.io/#organization"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Ryan Tabbara",
+          "affiliation": {
+            "@id": "https://wigiwork.github.io/#organization"
+          }
+        }
+      ],
+      "publisher": {
+        "@id": "https://wigiwork.github.io/#organization"
+      },
+      "isBasedOn": {
+        "@id": "https://doi.org/10.5281/zenodo.24643471"
+      },
+      "datePublished": "2026-12-10",
+      "version": "2026.4",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://zenodo.org/records/25037513/files/wigiwork_2026_104_tech_roles_compensation_taxonomy.csv"
+      }
     }
   ]
 }
@@ -148,6 +223,36 @@
       <h2 id="method">Source and scope</h2>
       <p>The published ranges reflect compensation expectations stated by senior professionals on Wigiwork. The source reports ranges and does not supply sample sizes, percentiles, or accepted offers. Each column retains its original currency and pay period.</p>
       <p><a href="https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks">Benchmark repository</a> · <a href="https://github.com/Wigiwork/tech-roles-skill-taxonomy">Roles and skills taxonomy</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </section>
+
+    <section aria-labelledby="open-data">
+      <h2 id="open-data">Open data directories</h2>
+      <ul>
+        <li><a href="https://www.kaggle.com/organizations/wigiwork-inc-pbc">Wigiwork on Kaggle</a></li>
+        <li><a href="https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates">Q4 2026 benchmark dataset on Kaggle</a></li>
+        <li><a href="https://huggingface.co/wigiwork">Wigiwork on Hugging Face</a></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24643471">Q4 2026 benchmark archive on Zenodo</a></li>
+      </ul>
+      <h3>104-role compensation matrix</h3>
+      <ul>
+        <li><a href="https://doi.org/10.5281/zenodo.25037513">Archive and DOI</a></li>
+        <li><a href="https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix">Kaggle dataset</a></li>
+        <li><a href="https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy">Hugging Face dataset</a></li>
+        <li><a href="https://github.com/Wigiwork/tech-roles-skill-taxonomy/releases/tag/v2026.4">GitHub release</a></li>
+      </ul>
+      <h3>Technical fields</h3>
+      <ul>
+        <li><a href="https://wigiwork.com/browse-tech-talent/software-engineering">Software Engineering</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/data-ai">Data &amp; AI</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/cloud-devops">Cloud &amp; DevOps</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/cybersecurity">Cybersecurity</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/product-delivery">Product &amp; Delivery</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/design-ux">Design &amp; UX</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/fintech-trading">Fintech &amp; Trading</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/qa-testing">QA &amp; Testing</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/it-operations">IT &amp; Operations</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/hr-recruiting">HR &amp; Recruiting</a></li>
+      </ul>
     </section>
   </main>
   <footer>Published by <a href="https://wigiwork.com/">Wigiwork Inc. PBC</a> · <a href="https://doi.org/10.5281/zenodo.24643471">DOI 10.5281/zenodo.24643471</a></footer>
