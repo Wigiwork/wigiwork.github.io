@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles across the US, UK/DACH, Central and Eastern Europe, and Latin America.">
+  <meta name="description" content="Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles and modeled recruiting funnel benchmarks across 10 disciplines.">
   <link rel="canonical" href="https://wigiwork.github.io/">
-  <title>Wigiwork Open Research — 2026 Global Software, AI &amp; Fintech Compensation Benchmarks</title>
+  <title>Wigiwork Open Research | Q4 2026 Compensation and Hiring Benchmarks</title>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,6 +27,12 @@
         },
         {
           "@id": "https://doi.org/10.5281/zenodo.25037513"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25386254"
+        },
+        {
+          "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks"
         }
       ]
     },
@@ -35,12 +41,12 @@
       "@id": "https://doi.org/10.5281/zenodo.24643471",
       "identifier": "10.5281/zenodo.24643471",
       "name": "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks",
-      "url": "https://wigiwork.github.io/",
+      "url": "https://doi.org/10.5281/zenodo.24643471",
       "sameAs": [
-        "https://doi.org/10.5281/zenodo.24643471",
-        "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates"
+        "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates",
+        "https://huggingface.co/datasets/wigiwork/2026-remote-tech-ai-fintech-compensation-benchmarks"
       ],
-      "description": "Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles across the US, UK/DACH, Central and Eastern Europe, and Latin America.",
+      "description": "Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles and modeled recruiting funnel benchmarks across 10 disciplines.",
       "creator": {
         "@id": "https://wigiwork.github.io/#organization"
       },
@@ -69,37 +75,41 @@
           "encodingFormat": "application/json",
           "contentUrl": "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/download/v2026.4/wigiwork_2026_european_uk_us_tech_ai_rates.json"
         }
-      ]
+      ],
+      "subjectOf": {
+        "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://wigiwork.github.io/#datasets"
+      }
     },
     {
-      "@type": "ItemList",
+      "@type": "DataCatalog",
       "@id": "https://wigiwork.github.io/#datasets",
       "name": "Wigiwork open datasets",
-      "itemListElement": [
+      "url": "https://wigiwork.github.io/",
+      "dataset": [
         {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@id": "https://doi.org/10.5281/zenodo.24643471"
-          }
+          "@id": "https://doi.org/10.5281/zenodo.24643471"
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@id": "https://doi.org/10.5281/zenodo.25037513"
-          }
+          "@id": "https://doi.org/10.5281/zenodo.25037513"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25386254"
         }
-      ]
+      ],
+      "publisher": {
+        "@id": "https://wigiwork.github.io/#organization"
+      }
     },
     {
       "@type": "Dataset",
       "@id": "https://doi.org/10.5281/zenodo.25037513",
       "identifier": "10.5281/zenodo.25037513",
       "name": "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Compensation Matrix (104 Specializations)",
-      "url": "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix",
+      "url": "https://doi.org/10.5281/zenodo.25037513",
       "sameAs": [
-        "https://doi.org/10.5281/zenodo.25037513",
         "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix",
         "https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy"
       ],
@@ -134,7 +144,77 @@
         "@type": "DataDownload",
         "encodingFormat": "text/csv",
         "contentUrl": "https://zenodo.org/records/25037513/files/wigiwork_2026_104_tech_roles_compensation_taxonomy.csv"
+      },
+      "subjectOf": {
+        "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://wigiwork.github.io/#datasets"
       }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25386254",
+      "identifier": "10.5281/zenodo.25386254",
+      "name": "2026 Technical Recruiting Funnel & Response Velocity Benchmarks: Inbound ATS vs. Upfront-Rate Direct Hiring (64 Specialisations)",
+      "description": "64 modeled hiring-funnel scenarios across 10 Wigiwork technical disciplines.",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Anatolii Feher",
+          "affiliation": {
+            "@id": "https://wigiwork.github.io/#organization"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Ryan Tabbara",
+          "affiliation": {
+            "@id": "https://wigiwork.github.io/#organization"
+          }
+        }
+      ],
+      "publisher": {
+        "@id": "https://wigiwork.github.io/#organization"
+      },
+      "datePublished": "2026-12-18",
+      "version": "v2026.5",
+      "temporalCoverage": "2026-10-01/2026-12-31",
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/download/v2026.5/wigiwork_2026_hiring_funnel_velocity_response_benchmarks.csv"
+      },
+      "url": "https://doi.org/10.5281/zenodo.25386254",
+      "sameAs": [
+        "https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks",
+        "https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "subjectOf": {
+        "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://wigiwork.github.io/#datasets"
+      },
+      "isAccessibleForFree": true,
+      "isBasedOn": [
+        {
+          "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24643471"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25037513"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks",
+      "url": "https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks",
+      "headline": "2026 Tech Hiring Salary and Response Rate Benchmarks"
     }
   ]
 }
@@ -178,14 +258,15 @@
       <a href="https://wigiwork.com/hire-tech-talent">Hire tech talent</a>
       <a href="https://wigiwork.com/browse-tech-talent">Browse tech talent</a>
       <a href="https://wigiwork.com/roles">Roles and skills</a>
+      <a href="https://wigiwork.com/ai-talent-search">AI talent search</a>
       <a href="https://wigiwork.com/stay-anonymous">Stay anonymous</a>
     </nav>
   </div></header>
   <main>
     <section class="intro">
-      <p class="period">Q4 2026 · Published 29 November 2026</p>
-      <h1>Global Software, AI &amp; Fintech Compensation Benchmarks</h1>
-      <p class="lede">Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles across the US, UK/DACH, Central and Eastern Europe, and Latin America.</p>
+      <p class="period">Q4 2026</p>
+      <h1>Technical Hiring and Compensation Benchmarks</h1>
+      <p class="lede">Explore Wigiwork’s Q4 2026 candidate asking compensation ranges for senior technical roles and modeled recruiting funnel benchmarks across 10 disciplines.</p>
       <div class="actions">
         <a href="https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/download/v2026.4/wigiwork_2026_european_uk_us_tech_ai_rates.csv">Download CSV</a>
         <a href="https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/download/v2026.4/wigiwork_2026_european_uk_us_tech_ai_rates.json">Download JSON</a>
@@ -225,6 +306,44 @@
       <p><a href="https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks">Benchmark repository</a> · <a href="https://github.com/Wigiwork/tech-roles-skill-taxonomy">Roles and skills taxonomy</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
     </section>
 
+    <section class="method" aria-labelledby="funnel">
+      <h2 id="funnel">Q4 2026 hiring funnel and response benchmarks</h2>
+      <p class="note">Field medians from 64 modeled recruiting scenarios. Inbound screening and outreach reply rates use different denominators. First access averages 3.0 days across all modeled cohorts.</p>
+      <div class="table" role="region" aria-labelledby="funnel" tabindex="0">
+        <table aria-labelledby="funnel">
+          <thead><tr><th scope="col">Technical field</th><th scope="col">Cohorts</th><th scope="col">Unqualified inbound (%)</th><th scope="col">Cold outreach replies (%)</th><th scope="col">Upfront-rate replies (%)</th><th scope="col">First access (days)</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Cloud &amp; DevOps</th><td>7</td><td>79.00</td><td>12.10</td><td>49.90</td><td>2.90</td></tr>
+          <tr><th scope="row">Cybersecurity</th><td>7</td><td>79.20</td><td>12.30</td><td>50.80</td><td>3.30</td></tr>
+          <tr><th scope="row">Data &amp; AI</th><td>7</td><td>74.30</td><td>13.60</td><td>48.50</td><td>3.20</td></tr>
+          <tr><th scope="row">Design &amp; UX</th><td>6</td><td>76.90</td><td>12.45</td><td>46.40</td><td>2.70</td></tr>
+          <tr><th scope="row">Fintech &amp; Trading</th><td>6</td><td>70.60</td><td>12.40</td><td>47.00</td><td>3.10</td></tr>
+          <tr><th scope="row">HR &amp; Tech Recruiting</th><td>6</td><td>67.50</td><td>13.95</td><td>47.45</td><td>3.10</td></tr>
+          <tr><th scope="row">IT Operations</th><td>6</td><td>71.25</td><td>13.75</td><td>48.90</td><td>2.75</td></tr>
+          <tr><th scope="row">Product &amp; Delivery</th><td>6</td><td>71.25</td><td>11.25</td><td>45.65</td><td>3.00</td></tr>
+          <tr><th scope="row">QA &amp; Testing</th><td>6</td><td>74.85</td><td>11.45</td><td>45.40</td><td>3.00</td></tr>
+          <tr><th scope="row">Software Engineering</th><td>7</td><td>73.00</td><td>13.50</td><td>47.10</td><td>2.70</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a href="https://doi.org/10.5281/zenodo.25386254">Archive and benchmark methodology</a> · <a href="https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks">Kaggle hiring funnel dataset</a> · <a href="https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks">Hugging Face dataset mirror</a></p>
+    </section>
+    <section class="method" aria-labelledby="research">
+      <h2 id="research">Wigi IQ Labs™ Research &amp; Benchmark Reports</h2>
+      <p><a href="https://wigiwork.com/insights">Wigi IQ Labs engineering research hub</a></p>
+      <ul>
+        <li><a href="https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks">2026 tech hiring salary and response benchmarks</a></li>
+        <li><a href="https://wigiwork.com/insights/direct-hiring-vs-agency-markups">Direct hiring and agency markups</a></li>
+        <li><a href="https://wigiwork.com/insights/engineering-rates-us-vs-european-b2b">US versus European engineering rates</a></li>
+        <li><a href="https://wigiwork.com/insights/why-boolean-recruiting-broke">Why Boolean recruiting broke in 2026</a></li>
+        <li><a href="https://wigiwork.com/insights/ai-llm-engineer-rates-2026">AI and LLM engineer rates</a></li>
+        <li><a href="https://wigiwork.com/insights/cloud-security-fintech-rates-2026">Cloud, security and fintech rates</a></li>
+        <li><a href="https://wigiwork.com/insights/open-weight-llms-inference-engineer-hiring">Open-weight inference engineering hiring</a></li>
+        <li><a href="https://wigiwork.com/insights/dach-ctos-nearshore-cee-engineers">DACH hiring and CEE engineers</a></li>
+        <li><a href="https://wigiwork.com/insights/model-context-protocol-enterprise-ai">Model Context Protocol in enterprise AI</a></li>
+      </ul>
+    </section>
+
     <section aria-labelledby="open-data">
       <h2 id="open-data">Open data directories</h2>
       <ul>
@@ -252,6 +371,15 @@
         <li><a href="https://wigiwork.com/browse-tech-talent/qa-testing">QA &amp; Testing</a></li>
         <li><a href="https://wigiwork.com/browse-tech-talent/it-operations">IT &amp; Operations</a></li>
         <li><a href="https://wigiwork.com/browse-tech-talent/hr-recruiting">HR &amp; Recruiting</a></li>
+      </ul>
+      <h3>Role guides and talent directories</h3>
+      <ul>
+        <li><a href="https://wigiwork.com/roles/data-ai">Data and AI role guides</a></li>
+        <li><a href="https://wigiwork.com/roles/software-engineering">Software engineering role guides</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/data-ai/ai-mlops">Browse available MLOps engineers</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/cybersecurity/application-security">Browse application security engineers</a></li>
+        <li><a href="https://wigiwork.com/roles/cloud-devops/site-reliability-engineers">Site reliability engineer role guide</a></li>
+        <li><a href="https://wigiwork.com/browse-tech-talent/fintech-trading">Browse fintech and trading specialists</a></li>
       </ul>
     </section>
   </main>
