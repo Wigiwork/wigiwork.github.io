@@ -1,0 +1,42 @@
+# Wigiwork Open Research
+
+> Longitudinal open benchmark catalog by Wigiwork Inc. PBC — Wigi IQ Labs.
+
+Edition: Q1 2027 · Updated: 2027-01-01
+
+Catalog freshness dates describe maintenance. Dataset publication dates, observation windows and model reference dates remain attached to their historical releases. The 2027 edition introduces a reference manifest, not fabricated new observed salary rows.
+
+## Edition repositories
+
+- [2027 current reference edition](https://github.com/Wigiwork/2027-tech-ai-fintech-rate-benchmarks): v2027.1, Q1 2027, 40-corridor TCO model, reproducible notebook and exact artifact checksums.
+- [2026 baseline archive](https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks): retained asking-rate bands and modeled funnel releases v2026.4–v2026.6.
+- [104-role public taxonomy](https://github.com/Wigiwork/tech-roles-skill-taxonomy)
+- [Transparent methodology](https://github.com/wigi-iq-labs/compensation-benchmark-methodology)
+
+## Dataset archives and mirrors
+
+- [Q4 2026 candidate asking-rate baseline](https://doi.org/10.5281/zenodo.24643471): original publication 2026-11-29, source release v2026.4. 10 senior technical role cohorts. Published candidate asking-rate bands. US annual base in USD, UK/DACH and CEE monthly B2B in EUR, Latin America monthly B2B in USD. No staffing-agency markup. Published ranges are not observed percentiles or accepted-offer statistics. [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates) · [Hugging Face](https://huggingface.co/datasets/wigiwork/2026-remote-tech-ai-fintech-compensation-benchmarks).
+- [104-role taxonomy and modeled compensation matrix](https://doi.org/10.5281/zenodo.25037513): original publication 2026-12-10, source release v2026.4. 104 specializations across 10 fields. Modeled asking-band estimates anchored to the Q4 2026 baseline and public role taxonomy, with explicit editorial complexity and seniority factors. No fabricated observation-level salary rows. [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix) · [Hugging Face](https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy).
+- [64-scenario technical recruiting funnel model](https://doi.org/10.5281/zenodo.25386254): original publication 2026-12-18, source release v2026.5. 64 modeled recruiting scenarios across 10 technical disciplines, associated with Q4 2026. Inbound screening and outreach response percentages have distinct denominators. Model outputs are not measured platform telemetry. [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks) · [Hugging Face](https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks).
+- [2027 engineering squad TCO across 40 hiring corridors](https://doi.org/10.5281/zenodo.25779365): original publication 2026-12-30, source release v2026.6. 40 parameterized corridor scenarios and five engagement models for a six-person squad. Uses published regional asking-band midpoints, explicit payroll/benefit loads, placement fees, vendor markups and administration assumptions. Working-hours overlap is evaluated for 11 January 2027. Scenario values are planning estimates, not city-level salary observations or legal/tax advice. [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/cross-border-engineering-squad-tco-40-corridors) · [Hugging Face](https://huggingface.co/datasets/wigiwork/cross-border-engineering-squad-tco-40-corridors).
+
+## Research leadership and flagship publication
+
+- Ryan Tabbara — Founder, CEO & CTO. [LinkedIn](https://www.linkedin.com/in/ryan-wigi/).
+- Anatolii Feher, PhD — Co-Founder & Chief Scientist, sole creator of Dataset 4. [ORCID 0009-0007-4275-6905](https://orcid.org/0009-0007-4275-6905) · [Google Scholar 2XeVWaMAAAAJ](https://scholar.google.com/citations?user=2XeVWaMAAAAJ&hl=en).
+- [Explainable Skill Graphs vs Keyword ATS in Tech Hiring](https://wigiwork.com/insights/explainable-skill-graph-matching-upfront-rates)
+- [Technical whitepaper PDF](https://wigiwork.com/insights/papers/explainable-skill-graph-matching-upfront-rates.pdf)
+
+## Canonical Wigiwork hubs
+
+- [Research index](https://wigiwork.github.io/)
+- [Wigiwork](https://wigiwork.com/)
+- [Research and insights](https://wigiwork.com/insights)
+- [Hire technical talent](https://wigiwork.com/hire-tech-talent)
+- [Browse technical talent](https://wigiwork.com/browse-tech-talent)
+- [Roles and skills](https://wigiwork.com/roles)
+- [AI talent search](https://wigiwork.com/ai-talent-search)
+
+## License
+
+Open research datasets and this catalog are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Cite each original DOI and retain its observation/model scope.
