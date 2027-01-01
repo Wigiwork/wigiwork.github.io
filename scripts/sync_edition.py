@@ -11,7 +11,7 @@ import re
 def planned_updates(root, today):
     year = today.year
     quarter = (today.month - 1) // 3 + 1
-    stamp = today.isoformat()
+    stamp = today.replace(day=1).isoformat()
     index = root / "index.html"
     html = index.read_text(encoding="utf-8")
     html, editions = re.subn(
